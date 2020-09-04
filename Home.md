@@ -1,1 +1,1 @@
-Welcome to the mernMeetify wiki!
+Welcome to the mernMeetify wiki!![](![](screenshots/home.png).)
