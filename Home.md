@@ -5,4 +5,5 @@ I've built Meetify using the <a href="https://www.geeksforgeeks.org/mern-stack/"
  
 Some Screenshots of the Web App:
 
-https://github.com/LesterKingsley/mernMeetify/blob/master/screenshots/home.png?raw=true(Home Page)
+https://github.com/LesterKingsley/mernMeetify/blob/master/screenshots/home.png?raw=true
+(Home Page)
