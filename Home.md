@@ -21,7 +21,3 @@ I've built Meetify using the <a href="https://www.geeksforgeeks.org/mern-stack/"
 ### create appointment
 ![Create Appointments](https://github.com/LesterKingsley/mernMeetify/blob/master/screenshots/createApmt.png?raw=true)
 
-
-***
-## Some Notes
-I planned to upload this heroku after this app is looking descent in my eyes.
