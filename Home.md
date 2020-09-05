@@ -3,7 +3,9 @@
 ## Introduction
 I've built Meetify using the <a href="https://www.geeksforgeeks.org/mern-stack/">MERN Stack</a> and some other technologies such as node frameworks,packages like <a href="https://www.npmjs.com/package/@hapi/joi">@hapi/joi</a> for the backend authentication securities,<a href="https://www.npmjs.com/package/jsonwebtoken">json web tokens</a> for authorizations in backend frontend,<a href="https://www.npmjs.com/package/jsonwebtoken">bootstrap 4</a> for the UI  and etc.As the description implies this is a social media app where users can create an account and create meetings/appointments/meetups to other existing users which they are connected with. The user is also have the ability to customize their profile page(profile picture,bio,address,number,etc.),request connection with other users,respond to users' invitation,search users and many more. This app is far from finish especially in the frontend side.I am mostly dealing with responsiveness issues in different screens since I am not so much of a css developer.
  
-## Some Screenshots of the Web App:
+***
+
+## Some Screenshots of the Meetify Web App:
 ### home page
 ![Home Page](https://github.com/LesterKingsley/mernMeetify/blob/master/screenshots/home.png?raw=true)
 
@@ -18,3 +20,8 @@ I've built Meetify using the <a href="https://www.geeksforgeeks.org/mern-stack/"
 
 ### create appointment
 ![Create Appointments](https://github.com/LesterKingsley/mernMeetify/blob/master/screenshots/createApmt.png?raw=true)
+
+
+***
+## Some Notes
+I planned to upload this heroku after this app is looking descent in my eyes.
