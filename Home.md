@@ -7,5 +7,14 @@ I've built Meetify using the <a href="https://www.geeksforgeeks.org/mern-stack/"
 ### home page
 ![Home Page](https://github.com/LesterKingsley/mernMeetify/blob/master/screenshots/home.png?raw=true)
 
-### register 
+### register box at the signup page
 ![Register](https://github.com/LesterKingsley/mernMeetify/blob/master/screenshots/signup.png?raw=true)
+
+### search box
+![Search](https://github.com/LesterKingsley/mernMeetify/blob/master/screenshots/search.png?raw=true)
+
+### respond to requests
+![Respond to Requests](https://github.com/LesterKingsley/mernMeetify/blob/master/screenshots/requests.png?raw=true)
+
+### create appointment
+![Create Appointments](https://github.com/LesterKingsley/mernMeetify/blob/master/screenshots/createApmt.png?raw=true)
